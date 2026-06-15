@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Content Publishing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Content Publishing System</h1>
+
+        <h2>Create User</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="createUser()">
+            Create User
+        </button>
+
+        <h2>Users</h2>
+
+        <button onclick="loadUsers()">
+            Load Users
+        </button>
+
+        <ul id="userList"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
